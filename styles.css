@@ -62,6 +62,16 @@ hr {
   width: 225px;
 }
 
+.hits {
+      font: 16px/20px Arial, sans-serif;
+    }
+    .counter {
+      border: 0;
+      width: 4ch;
+      height: 20px;
+      vertical-align: bottom;
+    }
+
 /* Clear floats after the columns */
 .row:after {
   content: "";
